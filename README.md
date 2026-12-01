@@ -7,6 +7,7 @@
 - **[MobileCopilot Studio](https://robotdsl.csail.mit.edu/studio/)**: design a robot, check it, drive it and run it in simulation.
 - **[Project page](https://robotdsl.csail.mit.edu/)**: the idea, the video, the results and runs on a real robot.
 - **[Documentation](https://robotdsl.csail.mit.edu/docs/)**: the language, what the compiler checks and how to run what it writes.
+- **[Paper](https://arxiv.org/abs/2611.38523)**: MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design, on arXiv.
 
 RobotDSL is a language and a compiler for mobile robots. A program states the robot, the world it drives in, its task and how a run is judged. The compiler assembles the robot from a library of real parts, checks the whole against itself and writes the files that ROS 2, Gazebo and MuJoCo run.
 
@@ -80,12 +81,16 @@ Build and Run ask the project's server, which answers only pages served from the
 The project page's content is under CC BY 4.0. The Studio is published to be used through this site, with all rights reserved. The robots, models and third-party files keep the licences that [LICENSE.md](LICENSE.md) names, and [docs/asset-sources.md](docs/asset-sources.md) lists the third-party files and where the page's figures come from.
 
 ```bibtex
-@misc{robotdsl_mobilecopilot,
-  title        = {MobileCopilot: A Domain-Specific Language Framework
-                  for Agentic Mobile Robot Design},
-  author       = {Akihisa Watanabe and Fang Jiawei and Zhiyang Dou and
-                  Yuxin Ray Song and Zizhao Tong and Yunsheng Tian and
-                  Minghao Guo and Benjamin Jones and Wojciech Matusik},
-  howpublished = {\url{https://robotdsl.csail.mit.edu/}}
+@misc{watanabe2026mobilecopilot,
+  title         = {MobileCopilot: A Domain-Specific Language Framework
+                   for Agentic Mobile Robot Design},
+  author        = {Akihisa Watanabe and Jiawei Fang and Zhiyang Dou and
+                   Yuxin Ray Song and Zizhao Tong and Yunsheng Tian and
+                   Minghao Guo and Benjamin Jones and Wojciech Matusik},
+  year          = {2026},
+  eprint        = {2611.38523},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.38523}
 }
 ```
